@@ -1,1 +1,1 @@
-# vr-exposure-theray
+# vr-exposure-therapy
